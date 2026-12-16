@@ -1,0 +1,14 @@
+# Python 3.11. Install with: pip install -r requirements.txt
+mujoco==3.17.0
+numpy==2.4.6
+matplotlib==3.11.2        # make_table_map.py
+
+# ---------------------------------------------------------------------------------------
+# Also required, not installable with pip: MuJoCo Menagerie (Google DeepMind's robot
+# models; this project uses franka_fr3/fr3.xml and franka_emika_panda/hand.xml).
+# It is NOT copied into this repo. scene.py reads it from its existing clone:
+#   default:   ../mujoco-lab/mujoco_menagerie   (mujoco-lab is a sibling of this folder)
+#   otherwise: set the environment variable MUJOCO_MENAGERIE to the clone's path, e.g.
+#              export MUJOCO_MENAGERIE=/path/to/mujoco_menagerie
+# To get it:   git clone https://github.com/google-deepmind/mujoco_menagerie.git
+# ---------------------------------------------------------------------------------------

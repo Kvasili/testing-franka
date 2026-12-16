@@ -1,0 +1,9 @@
+# Raw lab data (~97 MB): teleoperation videos, robot log, Scaniverse scans (the .obj headers
+# hold GPS coordinates) and photos. This repo is public: never commit or publish these.
+videos/
+
+# Python / OS clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
